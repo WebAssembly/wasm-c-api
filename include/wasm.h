@@ -182,8 +182,10 @@ enum wasm_valkind_enum {
   WASM_I64,
   WASM_F32,
   WASM_F64,
+  WASM_V128,  // Reflection only: wasm_val_t has no member to hold its value.
   WASM_EXTERNREF = 128,
   WASM_FUNCREF,
+  WASM_EXNREF,
 };
 
 WASM_API_EXTERN own wasm_valtype_t* wasm_valtype_new(wasm_valkind_t);

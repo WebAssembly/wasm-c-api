@@ -266,7 +266,8 @@ struct Limits {
 
 enum class ValKind : uint8_t {
   I32, I64, F32, F64,
-  EXTERNREF = 128, FUNCREF,
+  V128,  // Reflection only: Val has no member to hold its value.
+  EXTERNREF = 128, FUNCREF, EXNREF,
 };
 
 inline bool is_num(ValKind k) { return k < ValKind::EXTERNREF; }
